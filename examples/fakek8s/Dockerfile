@@ -1,4 +1,4 @@
-FROM registry.suse.com/bci/golang:1.26@sha256:48310d854fccd578867a510cf9fc8b5bbe80c95a5368679f4f9c830c0e33a868 AS builder
+FROM registry.suse.com/bci/golang:1.26@sha256:b673c05ec4523174269423a9dff436c267339cdfd9827bf9987e0fe447ad4f02 AS builder
 WORKDIR /app
 COPY . .
 RUN go mod download
